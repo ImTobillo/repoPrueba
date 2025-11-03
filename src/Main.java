@@ -2,6 +2,8 @@ import java.util.TreeMap;
 
 public class Main {
     public static void main(String[] args) {
+        System.out.println("holaaaaaa");
+
         Festival festival = new Festival("FestiFest", "Mar del Plata", 2025);
 
         Pelicula p1 = new Pelicula(2, 2025, "amores imaginarios", 2);

@@ -3,6 +3,7 @@ import java.util.TreeMap;
 public class Main {
     public static void main(String[] args) {
         System.out.println("holaaaaaa");
+        System.out.println("todo bien");
 
         Festival festival = new Festival("FestiFest", "Mar del Plata", 2025);
 
